@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lingareddy Rishitha Reddy - Personal Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #e6f7ff;
+      color: #333;
+    }
+    header {
+      background-color: #004d66;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 5px solid #00b3b3;
+    }
+    .profile-header {
+      max-width: 800px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #004d66;
+      border-bottom: 2px solid #00b3b3;
+      padding-bottom: 5px;
+      display: inline-block;
+    }
+    h1 {
+      color: #fff;
+      border-bottom: none;
+      margin-top: 10px;
+    }
+    h3 {
+      color: #008080;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    .section-container {
+      margin-bottom: 40px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+    }
+    /* About Me with photo beside */
+    .about-container {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .education-details {
+      padding-left: 20px;
+      border-left: 3px solid #b3e6ff;
+    }
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background-color: #eaf6ff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #cceeff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .social-links {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .social-icon {
+      font-size: 2.5em;
+      color: #004d66;
+      margin: 0 15px;
+      transition: color 0.3s ease;
+    }
+    .social-icon:hover {
+      color: #00b3b3;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #004d66;
+      color: #fff;
+      border-top: 5px solid #00b3b3;
+    }
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .project-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+</head>
+<body>
+  <header>
+    <div class="profile-header">
+      <h1>Lingareddy Rishitha Reddy</h1>
+      <p>B.Tech Student (3rd Year)</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Me with Photo -->
+    <section class="section-container">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <img src="your-photo.jpg" alt="Your Photo" class="profile-photo">
+        <p>
+          I am Lingareddy Rishitha Reddy, a passionate and dedicated 3rd-year B.Tech student with a keen interest in CSEAIML. I am constantly exploring new technologies and am committed to building practical solutions through my projects. I am a quick learner and a team player, always eager to contribute to innovative ideas.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section-container">
+      <h2>Education</h2>
+      <div class="education-details">
+  <h3> Board of Seconadary Education</h3>
+   <p><strong>Balavikas E.M high school</strong></p>
+  <p>completed my 10th standard with 99.4%</p>
+  <h3>  Board of Higher Seconadary Education</h3>
+   <p><strong>Narayana junior college</strong></p>
+  <p>completed my 11th & 12th standard with 82.1%</p>
+  
+      <h3>Bachelor of Technology (B.Tech)</h3>
+        <p><strong>CHRIST (Deemed to be University)</strong></p>
+        <p>Currently in 3rd Year</p>
+        <p><strong>Major:</strong> CSEAIML</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section-container">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project-card">
+          <h3>Player Behaviour detection in game purchase using ML 1</h3>
+          <p><strong>Technologies:</strong> <ul>
+                                   <li> frontend- HTML, CSS, JS </li>
+                                   <li> Backened- Python, flask, Scikit-lear </li>
+                                   <ul></p>
+                                    
+          <p>Player Behaviour Prediction for In-Game Purchases (Machine Learning Project):
+Developed synthetic player datasets and applied ML models (Decision Tree, Random Forest, Logistic Regression, XGBoost) to predict in-game purchases and identify key behavioral triggers, enabling data-driven monetization and player retention strategies.</p>
+        </div>
+        <div class="project-card">
+          <h3>Creating  admission college application</h3>
+          <p><strong>Technologies:</strong>Java</p>
+          <p>created the college application. with login and signup  options and after sigin a page  will be opened in the the user can able enetr all details like Full Name , father name , gender, date of birth , domain , courses   </p>
+        </div>
+        
+
+    <!-- Technical Skills -->
+    <section class="section-container">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Programming Languages: Python, C++, JavaScript</li>
+        <li>Web Development: HTML, CSS, React</li>
+        <li>Databases: MySQL, MongoDB</li>
+        <li>Machine Learning: TensorFlow, Scikit-learn</li>
+      </ul>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section-container">
+      <h2>Certifications</h2>
+      <ul>
+        <li>python programming - Issued by  cisco </li>
+        <li>dataanalytics - Issued by cisco</li>
+        <li>networking devices - Issued by Infosys Springboard</li>
+      </ul>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section-container">
+      <h2>Achievements</h2>
+      <ul>
+        <li>Acheived certificate in HCLGUI hackathon</li>
+        <li>Acheived  gold in geeks for geeks</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="section-container contact-section">
+      <h2>Contact & Social</h2>
+      <div class="social-links">
+        <a href="mailto:your.rishithalinagreddy@gmail.com" class="social-icon" target="_blank"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/lingareddy-rishitha-reddy-ab235a307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/your-github-username" class="social-icon" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="tel:+91-your-phone-number" class="social-icon"><i class="fas fa-phone"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Lingareddy Rishitha Reddy. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
